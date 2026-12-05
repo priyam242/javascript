@@ -16,3 +16,18 @@ console.log(subscription.city)
 
 let {name , price} = subscription;
 console.log(`${name} ne ${price} wala plan liya hai`);
+
+let student = {
+    std_name: "Priyam Prajapati",
+    age: 22,    
+    address: {
+        city: "Ahmendabad",
+        state: "Gujarat"
+    }
+}
+
+
+console.log(student)
+console.log(student.std_name)
+let {std_name , age } = student;
+console.log(`${std_name} is ${age} years old`);
